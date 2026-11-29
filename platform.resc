@@ -1,0 +1,17 @@
+using sysbus
+
+$name? = "STM32F4_Discovery"
+mach create $name
+
+# Official STM32F4 Discovery platform
+machine LoadPlatformDescription @platforms/boards/stm32f4_discovery-kit.repl
+
+cpu PerformanceInMips 125
+
+$bin? = @build/firmware.elf
+
+# UART analyzer (USART2 is common on Discovery)
+showAnalyzer sysbus.usart2
+
+# GDB server – important for VS Code debugging
+machine StartGdbServer 3333 true

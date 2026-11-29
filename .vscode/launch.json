@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug STM32F407 on Renode",
+            "type": "cppdbg",
+            "request": "launch",
+            "preLaunchTask": "Run Renode",
+            "postDebugTask": "Close Renode",
+            "miDebuggerServerAddress": "localhost:3333",
+            "cwd": "${workspaceFolder}",
+            "miDebuggerPath": "gdb-multiarch",
+            "program": "${workspaceFolder}/build/firmware.elf",
+            "stopAtEntry": true,
+            "externalConsole": false,
+            "MIMode": "gdb"
+        }
+    ]
+}

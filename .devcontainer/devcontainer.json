@@ -1,0 +1,13 @@
+{
+  "name": "STM32F407 Renode",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {},
+  "postCreateCommand": "sudo apt update && sudo apt install -y gcc-arm-none-eabi binutils-arm-none-eabi gdb-multiarch wget tar libgtk-3-0 libgdiplus",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ]
+    }
+  }
+}
